@@ -1,6 +1,6 @@
 // Datos del negocio y textos principales. Edita aquí sin tocar los componentes.
 export const SITE = {
-  name: 'NIKKIMA',
+  name: 'NikiMa',
   phoneDisplay: '+53 5 8370964',
   whatsappUrl: 'https://wa.me/5358370964',
 

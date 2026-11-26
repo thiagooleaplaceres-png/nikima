@@ -42,7 +42,7 @@ test('el mensaje coincide con el formato pedido y suma $11', () => {
   cart = add(cart, 'pies-acrilico')
   assert.equal(
     buildOrderMessage(getLines(cart)),
-    `Hola, NIKKIMA. Quisiera solicitar una cita.
+    `Hola, NikiMa. Quisiera solicitar una cita.
 
 Estos son los servicios que deseo:
 

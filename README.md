@@ -1,4 +1,4 @@
-# NIKKIMA
+# NikiMa
 
 Web de manicura y pedicura con catálogo de precios, galería, carrito y pedido de cita por WhatsApp.
 Hecha con React, Vite, JavaScript y CSS. No necesita servidor ni base de datos.
@@ -55,7 +55,7 @@ dentro de la carpeta del proyecto:
 ```bash
 git init -b main
 git add .
-git commit -m "Web de NIKKIMA"
+git commit -m "Web de NikiMa"
 git remote add origin https://github.com/TU-USUARIO/nikkima.git
 git push -u origin main
 ```
